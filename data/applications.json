@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16T22:39:57.789608+00:00",
+ "updated": "2026-11-24T00:30:09.668867+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -187,8 +187,8 @@
    "role": "applying to HelloFresh!",
    "source": "ats",
    "dateApplied": "2026-11-09",
-   "stage": "applied",
-   "stageDate": null
+   "stage": "rejected",
+   "stageDate": "2026-11-19"
   },
   {
    "id": "e745cfab",
@@ -205,6 +205,24 @@
    "role": "Vendor & Workforce Operations Lead",
    "source": "ats",
    "dateApplied": "2026-11-16",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "4a0b3f95",
+   "company": "Whatnot",
+   "role": "applying to Whatnot!",
+   "source": "ats",
+   "dateApplied": "2026-11-21",
+   "stage": "screen",
+   "stageDate": "2026-11-21"
+  },
+  {
+   "id": "f4fa456d",
+   "company": "Zoox",
+   "role": "your application to Zoox",
+   "source": "ats",
+   "dateApplied": "2026-11-21",
    "stage": "applied",
    "stageDate": null
   },
