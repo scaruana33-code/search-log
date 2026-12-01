@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T00:30:09.668867+00:00",
+ "updated": "2026-12-01T03:23:28.915521+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -225,6 +225,15 @@
    "dateApplied": "2026-11-21",
    "stage": "applied",
    "stageDate": null
+  },
+  {
+   "id": "b979e873",
+   "company": "Guidehouse Workday",
+   "role": "45224 Lead, Extended Workforce Program",
+   "source": "ats",
+   "dateApplied": "2026-11-30",
+   "stage": "rejected",
+   "stageDate": "2026-11-30"
   },
   {
    "id": "d6cb7b41",
