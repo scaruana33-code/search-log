@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:23:28.915521+00:00",
+ "updated": "2026-12-04T22:05:17.805471+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -16,8 +16,8 @@
    "role": "Senior Program Manager I",
    "source": "ats",
    "dateApplied": "2026-10-29",
-   "stage": "applied",
-   "stageDate": null
+   "stage": "rejected",
+   "stageDate": "2026-12-01"
   },
   {
    "id": "8226314b",
@@ -234,6 +234,24 @@
    "dateApplied": "2026-11-30",
    "stage": "rejected",
    "stageDate": "2026-11-30"
+  },
+  {
+   "id": "317074db",
+   "company": "Greenhouse-Mail",
+   "role": "Program Manager, Safeguards Workforce Operations",
+   "source": "ats",
+   "dateApplied": "2026-12-01",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "770a56da",
+   "company": "Myworkday",
+   "role": "your interest in Premier, Inc.",
+   "source": "ats",
+   "dateApplied": "2026-12-03",
+   "stage": "rejected",
+   "stageDate": "2026-12-03"
   },
   {
    "id": "d6cb7b41",
