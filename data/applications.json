@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:05:17.805471+00:00",
+ "updated": "2026-12-05T20:14:28.875734+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -252,6 +252,51 @@
    "dateApplied": "2026-12-03",
    "stage": "rejected",
    "stageDate": "2026-12-03"
+  },
+  {
+   "id": "5b58d5ca",
+   "company": "Nychhc",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-04",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "82d00274",
+   "company": "Lyra Technology Group",
+   "role": "applying to Lyra Technology Group!",
+   "source": "ats",
+   "dateApplied": "2026-12-04",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "0564ca9b",
+   "company": "JetBlue",
+   "role": "applying to JetBlue",
+   "source": "ats",
+   "dateApplied": "2026-12-04",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "d47efa08",
+   "company": "Turing",
+   "role": "Personal Account Generalist Raters",
+   "source": "ats",
+   "dateApplied": "2026-12-05",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "21b5657a",
+   "company": "Turing",
+   "role": "Prompt &amp; Verifier",
+   "source": "ats",
+   "dateApplied": "2026-12-05",
+   "stage": "applied",
+   "stageDate": null
   },
   {
    "id": "d6cb7b41",
