@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:14:28.875734+00:00",
+ "updated": "2026-12-06T17:38:59.246371+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -295,6 +295,42 @@
    "role": "Prompt &amp; Verifier",
    "source": "ats",
    "dateApplied": "2026-12-05",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "8b948bba",
+   "company": "ConEdison",
+   "role": "Sr System Analyst",
+   "source": "ats",
+   "dateApplied": "2026-12-06",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "67e86fbf",
+   "company": "@hr1.mta.org (Metropolitan Transportation Authority) via Talemetry",
+   "role": "Senior Manager Workforce Forecasting & Planning",
+   "source": "ats",
+   "dateApplied": "2026-12-06",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "d626144d",
+   "company": "MetroSys",
+   "role": "applying",
+   "source": "ats",
+   "dateApplied": "2026-12-06",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "5f68f531",
+   "company": "Block",
+   "role": "applying",
+   "source": "ats",
+   "dateApplied": "2026-12-06",
    "stage": "applied",
    "stageDate": null
   },
