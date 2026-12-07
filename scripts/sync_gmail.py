@@ -220,6 +220,9 @@ def upsert(apps, company, role, source, date, stage):
     # Rejections never overwrite a reached interview stage, so rounds stay counted.
 
 
+TRACKER_URL = "https://scaruana33-code.github.io/search-log/"
+
+
 def summary(apps):
     today = dt.date.today()
     since = (today - dt.timedelta(days=7)).isoformat()
@@ -227,6 +230,7 @@ def summary(apps):
     events = [a for a in apps if a["stage"] in INTERVIEW and (a["stageDate"] or "") >= since]
     offers = [a for a in apps if a["stage"] == "offer" and (a["stageDate"] or "") >= since]
     lines = [f"Job search summary, week ending {today.isoformat()}", "",
+             f"Full tracker: {TRACKER_URL}", "",
              f"Applications submitted: {len(applied)}",
              f"Interview events: {len(events)}",
              f"Offers: {len(offers)}", "", "Conversion by source (all time):"]
