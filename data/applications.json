@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:38:59.246371+00:00",
+ "updated": "2026-12-07T13:22:52.593332+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -331,6 +331,24 @@
    "role": "applying",
    "source": "ats",
    "dateApplied": "2026-12-06",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "4530aab0",
+   "company": "Recruiter.com",
+   "role": "applying to Recruiter.com",
+   "source": "ats",
+   "dateApplied": "2026-12-07",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "010b2d9f",
+   "company": "Lyra Tech Group",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-07",
    "stage": "applied",
    "stageDate": null
   },
