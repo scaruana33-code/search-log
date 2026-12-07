@@ -220,6 +220,9 @@ def upsert(apps, company, role, source, date, stage):
     # Rejections never overwrite a reached interview stage, so rounds stay counted.
 
 
+TRACKER_URL = "https://scaruana33-code.github.io/search-log/"
+
+
 def summary(apps):
     today = dt.date.today()
     since = (today - dt.timedelta(days=7)).isoformat()
@@ -227,6 +230,7 @@ def summary(apps):
     events = [a for a in apps if a["stage"] in INTERVIEW and (a["stageDate"] or "") >= since]
     offers = [a for a in apps if a["stage"] == "offer" and (a["stageDate"] or "") >= since]
     lines = [f"Job search summary, week ending {today.isoformat()}", "",
+             f"Full tracker: {TRACKER_URL}", "",
              f"Applications submitted: {len(applied)}",
              f"Interview events: {len(events)}",
              f"Offers: {len(offers)}", "", "Conversion by source (all time):"]
@@ -295,10 +299,13 @@ def main():
 
     if SEND_SUMMARY:
         mail = MIMEText(summary(apps))
-        mail["to"], mail["from"], mail["subject"] = me, me, "Your weekly job-search summary"
+        # Extra recipients come from the SUMMARY_RECIPIENTS secret (comma-separated), kept out of this public repo.
+        extra = [a.strip() for a in os.environ.get("SUMMARY_RECIPIENTS", "").split(",") if a.strip()]
+        mail["to"] = ", ".join([me] + [a for a in extra if a.lower() != me.lower()])
+        mail["from"], mail["subject"] = me, "Your weekly job-search summary"
         raw = base64.urlsafe_b64encode(mail.as_bytes()).decode()
         gmail.users().messages().send(userId="me", body={"raw": raw}).execute()
-        print("Summary email sent to", me)
+        print(f"Summary email sent to you and {len(extra)} other recipient(s)")
 
 
 if __name__ == "__main__":

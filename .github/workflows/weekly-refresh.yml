@@ -27,6 +27,7 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          SUMMARY_RECIPIENTS: ${{ secrets.SUMMARY_RECIPIENTS }}
           LOOKBACK_DAYS: ${{ inputs.lookback_days || '14' }}
       - name: Commit updated data
         run: |
