@@ -295,10 +295,13 @@ def main():
 
     if SEND_SUMMARY:
         mail = MIMEText(summary(apps))
-        mail["to"], mail["from"], mail["subject"] = me, me, "Your weekly job-search summary"
+        # Extra recipients come from the SUMMARY_RECIPIENTS secret (comma-separated), kept out of this public repo.
+        extra = [a.strip() for a in os.environ.get("SUMMARY_RECIPIENTS", "").split(",") if a.strip()]
+        mail["to"] = ", ".join([me] + [a for a in extra if a.lower() != me.lower()])
+        mail["from"], mail["subject"] = me, "Your weekly job-search summary"
         raw = base64.urlsafe_b64encode(mail.as_bytes()).decode()
         gmail.users().messages().send(userId="me", body={"raw": raw}).execute()
-        print("Summary email sent to", me)
+        print(f"Summary email sent to you and {len(extra)} other recipient(s)")
 
 
 if __name__ == "__main__":
