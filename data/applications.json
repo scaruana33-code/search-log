@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:22:52.593332+00:00",
+ "updated": "2026-12-08T02:42:40.172044+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -347,6 +347,15 @@
    "id": "010b2d9f",
    "company": "Lyra Tech Group",
    "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-07",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "aa0aa269",
+   "company": "Lyra Tech Group",
+   "role": "Regarding your application to Lyra Tech Group",
    "source": "ats",
    "dateApplied": "2026-12-07",
    "stage": "applied",
