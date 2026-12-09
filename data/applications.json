@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:42:40.172044+00:00",
+ "updated": "2026-12-09T16:43:10.082520+00:00",
  "items": [
   {
    "id": "33ccee99",
@@ -358,6 +358,51 @@
    "role": "Regarding your application to Lyra Tech Group",
    "source": "ats",
    "dateApplied": "2026-12-07",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "9dd49ce8",
+   "company": "OSI Engineering",
+   "role": "Unknown role",
+   "source": "linkedin",
+   "dateApplied": "2026-12-08",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "d0210f13",
+   "company": "Uber",
+   "role": "305470",
+   "source": "ats",
+   "dateApplied": "2026-12-08",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "09060e46",
+   "company": "Benda Infotech",
+   "role": "Thank You!",
+   "source": "ats",
+   "dateApplied": "2026-12-08",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "1412be31",
+   "company": "General Matter",
+   "role": "your application to General Matter",
+   "source": "ats",
+   "dateApplied": "2026-12-08",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "7e64c17e",
+   "company": "General Matter",
+   "role": "applying to General Matter",
+   "source": "ats",
+   "dateApplied": "2026-12-08",
    "stage": "applied",
    "stageDate": null
   },
