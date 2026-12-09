@@ -100,6 +100,42 @@
   .modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;}
   .empty{color:var(--muted);font-size:13px;text-align:center;padding:30px 0;}
 
+  /* One-screen layout on desktop: summary on the left, application list on the right
+     (it scrolls inside its own panel), so the whole dashboard fits one screenshot. */
+  th{position:sticky;top:0;background:var(--panel);z-index:1;}
+  @media(min-width:1100px){
+    .wrap{max-width:1680px;padding:18px 24px;}
+    header{margin-bottom:14px;}
+    .layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:14px;align-items:stretch;}
+    .col-left > :last-child{margin-bottom:0;}
+    .stat-row{gap:10px;margin-bottom:12px;}
+    .stat{padding:12px 14px;}
+    .stat .n{font-size:24px;}
+    .stat .l{margin-top:6px;}
+    .panel{padding:14px 16px;margin-bottom:12px;}
+    .panel h2{margin-bottom:10px;}
+    .chart{height:120px;}
+    .legend{margin-top:8px;}
+    .funnel{gap:6px 12px;grid-template-columns:90px 1fr;}
+    .funnel .track{height:22px;}
+    .rounds .rc{padding:8px;}
+    .rounds .rc .n{font-size:18px;}
+    .apps-panel{margin-bottom:0;display:flex;flex-direction:column;min-height:0;position:relative;}
+    .apps-panel .table-wrap{flex:1 1 0;min-height:0;max-height:none;}
+    td{padding:6px 10px;}
+    td.mono{white-space:nowrap;}
+    .stat .l{font-size:12px;}
+  }
+  @media(min-width:1100px) and (max-height:800px){
+    .chart{height:104px;}
+    .rounds .rc{padding:6px;}
+  }
+  @media(min-width:1100px) and (min-height:640px){
+    .wrap{height:100vh;display:flex;flex-direction:column;}
+    .layout{flex:1;min-height:0;}
+    .col-left{overflow:auto;}
+  }
+
   @media(max-width:680px){
     .stat-row{grid-template-columns:repeat(2,1fr);}
     .rounds{grid-template-columns:repeat(3,1fr);}
@@ -122,6 +158,8 @@
     </div>
   </header>
 
+  <div class="layout">
+  <div class="col-left">
   <div class="stat-row" id="statRow"></div>
 
   <div class="panel">
@@ -143,12 +181,14 @@
     <h2>Interview rounds reached <span class="hint" id="avgRounds"></span></h2>
     <div class="rounds" id="rounds"></div>
   </div>
+  </div>
 
-  <div class="panel">
+  <div class="panel apps-panel">
     <h2>Applications <span class="hint" id="appCount"></span></h2>
     <div class="table-wrap"><table id="appTable"><thead><tr>
       <th>Company / role</th><th>Source</th><th>Applied</th><th>Stage</th><th></th>
     </tr></thead><tbody id="appBody"></tbody></table></div>
+  </div>
   </div>
 </div>
 
@@ -317,7 +357,7 @@ function renderChart(){
   el.innerHTML = weeks.map(w=>{
     const v = byWeek[w.key];
     const total = v.applied+v.interview+v.offer;
-    const scale = 118/maxV;
+    const scale = Math.max(60, el.clientHeight - 44)/maxV;
     return `<div class="col">
       <div class="val">${total||''}</div>
       <div class="bar" style="height:${Math.max(total*scale,total>0?3:0)}px">
