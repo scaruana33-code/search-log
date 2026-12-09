@@ -44,11 +44,15 @@ Use this if you want fresh numbers before Monday, or if a Monday run failed.
 6. In the box labelled **"Days of Gmail to scan (use e.g. 90 to backfill)"**, type a number of days:
    - **14** (the default): a normal catch-up. Use this almost every time.
    - **90**: a full backfill. Use it only if you think a lot was missed, for example after the workflow was broken for several weeks.
-7. Click the green **Run workflow** button.
-8. Wait a few seconds and refresh the page. A new run appears at the top of the list with a yellow dot (running).
+7. In the box labelled **"LinkedIn update"**, pick one (see [section 7](#7-posting-your-progress-to-linkedin)):
+   - **post** (the default): posts your totals to your LinkedIn profile after the refresh.
+   - **preview only**: shows the post in the run log without posting it.
+   - **skip**: no LinkedIn at all.
+8. Click the green **Run workflow** button.
+9. Wait a few seconds and refresh the page. A new run appears at the top of the list with a yellow dot (running).
    - A 14-day run takes about 1 to 3 minutes.
    - A 90-day run can take 10 minutes or more.
-9. When it finishes, the dot turns into a **green check ✅** (worked) or a **red X ❌** (failed). If you see a red X, go to [Troubleshooting](#6-troubleshooting).
+10. When it finishes, the dot turns into a **green check ✅** (worked) or a **red X ❌** (failed). If you see a red X, go to [Troubleshooting](#6-troubleshooting).
 
 > **Tip:** It's safe to run it as often as you like. Running it twice won't create duplicate jobs.
 >
@@ -180,11 +184,67 @@ Fix these in the dashboard, then Export CSV and upload it as `manual.csv` (secti
 
 ---
 
+## 7. Posting your progress to LinkedIn
+
+When **you** run the refresh from the Actions tab (section 3), it can also post a short update to your LinkedIn profile. The automatic Monday run **never** posts.
+
+The post shares totals only. It never names a company, a role or a note:
+
+```
+Job search update
+
+Applications sent: 151 (13 in the last 7 days)
+Reached an interview: 16 (11% of applications)
+Final rounds: 2
+Offers: 0
+
+Still looking, and open to connecting.
+
+#OpenToWork #JobSearch
+```
+
+The post is **public**. To see exactly what would go out, run it once with **preview only**, then open the run, click **refresh**, and expand the step **Post metrics to LinkedIn**.
+
+### One-time setup: get a LinkedIn token
+
+1. Go to **https://www.linkedin.com/developers/apps** and sign in with your normal LinkedIn account.
+2. Click **Create app**. Name it `Search Log`. LinkedIn asks for a **LinkedIn Page**: pick one you manage, or click the link to create a simple page first. Upload any small logo, tick the agreement box and click **Create app**.
+3. Open the **Products** tab. Click **Request access** next to **Share on LinkedIn**, and again next to **Sign In with LinkedIn using OpenID Connect**. Both are approved straight away.
+4. Go to **https://www.linkedin.com/developers/tools/oauth/token-generator**.
+5. Pick your **Search Log** app. Tick **openid**, **profile** and **w_member_social**. Click **Request access token**, then **Allow**.
+6. Copy the long token it shows. Don't save it in any file.
+
+### Put the token in GitHub (never in a file)
+
+1. Go to **https://github.com/scaruana33-code/search-log/settings/secrets/actions**.
+2. Click **New repository secret**.
+3. In **Name**, type exactly `LINKEDIN_ACCESS_TOKEN`.
+4. In **Secret**, paste the token. Click **Add secret**.
+
+> ⚠️ **Only ever paste the token into the GitHub secrets page.** This repository is public. A token pasted into the workflow, a script or an uploaded file can be seen by anyone, and lets them post on your LinkedIn.
+
+### Every 60 days: renew the token
+
+LinkedIn tokens stop working after **60 days**. When the LinkedIn step fails with **401**, repeat steps 4 to 6 above, then on the GitHub secrets page click the pencil next to `LINKEDIN_ACCESS_TOKEN` and paste the new token.
+
+### If the LinkedIn step fails
+
+- **401**: the token expired or was pasted wrong. Make a new one (above).
+- **403**: the token is missing **w_member_social**. Make a new one with it ticked.
+- **426**: LinkedIn retired the API version. Ask Claude to update `LINKEDIN_VERSION` in `scripts/post_linkedin.py`.
+- **"LINKEDIN_ACCESS_TOKEN secret is not set"**: the secret is missing or misspelled. Check the name is exactly `LINKEDIN_ACCESS_TOKEN`.
+
+The Gmail refresh and the data file are saved before LinkedIn runs, so a LinkedIn failure never loses your update.
+
+---
+
 ## Quick reference
 
 | I want to… | Do this |
 |---|---|
 | Update now | Actions → Weekly job-search refresh → Run workflow → `14` → Run workflow |
+| Update and post to LinkedIn | Same, with **LinkedIn update** set to `post` |
+| Renew the LinkedIn token | Every 60 days: section 7 → update `LINKEDIN_ACCESS_TOKEN` |
 | Catch up after a long break | Same, but type `90` |
 | See this week's numbers | Gmail: "Your weekly job-search summary" |
 | See the full list | Repository → `data` → `applications.json`, or the dashboard |

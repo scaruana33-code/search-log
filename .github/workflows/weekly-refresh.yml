@@ -8,6 +8,14 @@ on:
       lookback_days:
         description: "Days of Gmail to scan (use e.g. 90 to backfill)"
         default: "14"
+      linkedin:
+        description: "LinkedIn update (manual runs only; the Monday run never posts)"
+        type: choice
+        default: "post"
+        options:
+          - post
+          - preview only
+          - skip
 
 permissions:
   contents: write
@@ -38,3 +46,9 @@ jobs:
             git commit -m "Weekly refresh"
             git push
           fi
+      - name: Post metrics to LinkedIn (manual runs only)
+        if: github.event_name == 'workflow_dispatch' && inputs.linkedin != 'skip'
+        run: python scripts/post_linkedin.py
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          DRY_RUN: ${{ inputs.linkedin == 'preview only' }}
