@@ -98,15 +98,21 @@ To see the newest data after a later run, download the ZIP again (steps 1 to 3) 
 
 Some things can't be read from email, such as LinkedIn's Archived tab, networking contacts, and recruiters who only use InMail. Your hand-kept list lives in **`data/manual.csv`**, and the robot always treats it as the truth. It never deletes or changes rows in that file.
 
-To update it:
+To update it (about 2 minutes, once a week):
 
 1. In the dashboard, make your changes (set each job's **Outcome**, add notes, add jobs with **+ Log application**).
-2. Click **Export CSV**. A file is saved to your Downloads folder.
-3. **Rename the file to `manual.csv` exactly.** See the Windows warning below first.
-4. On GitHub, open the **data** folder, click **Add file** and then **Upload files**.
-5. Drag `manual.csv` into the page, then click the green **Commit changes** button at the bottom. This replaces the old file.
+2. Click **Export CSV**. A file named like `search-log-2026-12-09.csv` is saved to your Downloads folder. You don't need to rename it.
+3. On GitHub, open your **search-log** repository and click the **data** folder. Check that the page title now reads **search-log / data**.
+4. Click **Add file**, then **Upload files**, drag the exported file into the page, and click the green **Commit changes** button.
+5. Go to the **Actions** tab, click **Weekly job-search refresh**, then **Run workflow** (choose **skip** for LinkedIn if you don't want a post). In about 2 minutes the dashboard and the Power BI report show your changes. If you skip this step, Monday's run picks it up.
 
-### ⚠️ Windows file-name warning
+**How to check it worked:** after the run finishes (green tick in Actions), open the **data** folder. You should see only `applications.json` and `manual.csv`. The run renames your export to `manual.csv` and deletes any older exports for you.
+
+**If you upload to the wrong folder:** don't worry. Since December 2026 the refresh also finds an export sitting in the main folder, moves it into `data/manual.csv`, and removes leftover copies. Running the workflow (step 5) is all it takes.
+
+**Uploading `manual.csv` the old way still works.** If you rename the file to exactly `manual.csv` and upload it to the **data** folder, that's fine too.
+
+### ⚠️ Windows file-name warning (only if you rename the file)
 
 Windows hides the end of file names (the ".csv" or ".json" part) by default. That can make a file *look* like `manual.csv` when it's really `manual.csv.csv` or `manual.csv.txt`, and then the robot won't find it.
 
@@ -180,7 +186,7 @@ The robot guesses from email wording, so it isn't perfect. A few known quirks:
 - Jobs from recruiter emails are sometimes named after the **recruiter** instead of the company.
 - Odd subject lines can come out as **"Unknown role"**.
 
-Fix these in the dashboard, then Export CSV and upload it as `manual.csv` (section 5). Your corrections will stick from then on.
+Fix these in the dashboard, then Export CSV and upload it to the `data` folder (section 5). Your corrections will stick from then on.
 
 ---
 
@@ -248,5 +254,5 @@ The Gmail refresh and the data file are saved before LinkedIn runs, so a LinkedI
 | Catch up after a long break | Same, but type `90` |
 | See this week's numbers | Gmail: "Your weekly job-search summary" |
 | See the full list | Repository → `data` → `applications.json`, or the dashboard |
-| Save my own edits | Dashboard → Export CSV → rename to `manual.csv` → upload to `data` folder |
+| Save my own edits | Dashboard → Export CSV → upload to the `data` folder → Actions → Run workflow |
 | Fix "invalid_grant" | Get a new token (section 6) → Settings → Secrets → update `GOOGLE_REFRESH_TOKEN` |

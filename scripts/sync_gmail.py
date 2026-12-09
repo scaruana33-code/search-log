@@ -170,6 +170,29 @@ def load_manual(path):
     return rows
 
 
+EXPORT_NAME = re.compile(r"search-log.*\.csv(\.(csv|txt))?$", re.I)
+
+
+def adopt_export(root):
+    """Dashboard exports uploaded with their download name (search-log-2026-12-09.csv),
+    in the main folder or in data/, become data/manual.csv. The newest wins, the rest are
+    removed. Returns the file it used, or None."""
+    found = [p for d in (root, root / "data") if d.exists() for p in d.iterdir()
+             if p.is_file() and EXPORT_NAME.match(p.name)]
+    if not found:
+        return None
+    def when(p):
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", p.name)
+        return (m.group(1) if m else "", p.name)
+    found.sort(key=when)
+    newest = found[-1]
+    manual = root / "data" / "manual.csv"
+    manual.write_bytes(newest.read_bytes())
+    for p in found:
+        p.unlink()
+    return newest.name
+
+
 def merge_manual(apps, manual):
     """Your locked rows, plus email rows for applications newer than your list."""
     keys = {(norm_company(m["company"]), m["role"].lower()) for m in manual}
@@ -254,6 +277,9 @@ def main():
     gmail = build("gmail", "v1", credentials=creds, cache_discovery=False)
     me = gmail.users().getProfile(userId="me").execute()["emailAddress"]
 
+    adopted = adopt_export(DATA.parent.parent)
+    if adopted:
+        print(f"Used {adopted} as data/manual.csv")
     doc = json.loads(DATA.read_text()) if DATA.exists() else {"items": []}
     manual = load_manual(MANUAL)
     apps = merge_manual(doc["items"] if isinstance(doc, dict) else doc, manual)

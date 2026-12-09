@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from sync_gmail import classify, load_manual, merge_manual, skip_sender, upsert
+from sync_gmail import adopt_export, classify, load_manual, merge_manual, skip_sender, upsert
 
 ME = "me@example.com"
 
@@ -106,3 +106,20 @@ class ManualListTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AdoptExportTest(unittest.TestCase):
+    def test_newest_export_becomes_manual_csv(self):
+        d = tempfile.TemporaryDirectory(); self.addCleanup(d.cleanup)
+        root = Path(d.name); (root / "data").mkdir()
+        (root / "data" / "manual.csv").write_text("old")
+        (root / "search-log-2026-11-12 (1).csv").write_text("nov")
+        (root / "search-log-2026-12-09.csv").write_text("dec")
+        (root / "data" / "search-log-2026-10-28.csv.txt").write_text("oct")
+        self.assertEqual(adopt_export(root), "search-log-2026-12-09.csv")
+        self.assertEqual((root / "data" / "manual.csv").read_text(), "dec")
+        self.assertEqual(sorted(p.name for p in root.rglob("*") if p.is_file()), ["manual.csv"])
+
+    def test_nothing_to_adopt(self):
+        d = tempfile.TemporaryDirectory(); self.addCleanup(d.cleanup)
+        self.assertIsNone(adopt_export(Path(d.name)))
