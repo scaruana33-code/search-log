@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-09T16:49:48.814015+00:00",
+ "updated": "2026-12-09T21:45:32.757628+00:00",
  "items": [
+  {
+   "id": "acd5c053",
+   "company": "Paycomonline",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-09",
+   "stage": "applied",
+   "stageDate": null
+  },
   {
    "id": "33ccee99",
    "company": "Moody's  Attraction",
@@ -8,7 +17,10 @@
    "source": "ats",
    "dateApplied": "2026-10-28",
    "stage": "rejected",
-   "stageDate": "2026-10-28"
+   "stageDate": "2026-10-28",
+   "outcome": "rejected",
+   "notes": "",
+   "locked": true
   },
   {
    "id": "798d61f6",
@@ -17,25 +29,34 @@
    "source": "ats",
    "dateApplied": "2026-10-29",
    "stage": "rejected",
-   "stageDate": "2026-12-01"
+   "stageDate": "2026-12-01",
+   "outcome": "rejected",
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "8226314b",
+   "id": "86373adf",
    "company": "NATIONAL GRID UK LIMITED",
    "role": "Unknown role",
    "source": "ats",
    "dateApplied": "2026-10-31",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "187af055",
+   "id": "2e6c1b4b",
    "company": "cornell",
    "role": "Unknown role",
    "source": "ats",
    "dateApplied": "2026-11-01",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "3f84e030",
@@ -44,7 +65,10 @@
    "source": "ats",
    "dateApplied": "2026-10-29",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "e449753c",
@@ -53,25 +77,22 @@
    "source": "ats",
    "dateApplied": "2026-11-02",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "d962d49c",
+   "id": "785057a1",
    "company": "Michael Kors",
    "role": "Unknown role",
    "source": "linkedin",
    "dateApplied": "2026-11-02",
    "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "e9f8c9a9",
-   "company": "Rachel Harrington",
-   "role": "Amazon application: Status update",
-   "source": "ats",
-   "dateApplied": "2026-11-02",
-   "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "a5c1b761",
@@ -80,7 +101,10 @@
    "source": "ats",
    "dateApplied": "2026-11-03",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "1a3d47d6",
@@ -89,16 +113,22 @@
    "source": "ats",
    "dateApplied": "2026-11-03",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "dd00f4ab",
+   "id": "70b7a08b",
    "company": "Accenture",
    "role": "Unknown role",
    "source": "ats",
    "dateApplied": "2026-11-04",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "639f3abd",
@@ -107,7 +137,10 @@
    "source": "recruiter",
    "dateApplied": "2026-11-04",
    "stage": "final",
-   "stageDate": "2026-11-04"
+   "stageDate": "2026-11-04",
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "1272585b",
@@ -116,7 +149,10 @@
    "source": "ats",
    "dateApplied": "2026-11-05",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "a6ff3c2d",
@@ -125,16 +161,22 @@
    "source": "ats",
    "dateApplied": "2026-11-06",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "cf77fc7a",
+   "id": "d4c46288",
    "company": "Oliver Wyman",
    "role": "Unknown role",
    "source": "linkedin",
    "dateApplied": "2026-11-06",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "f3193b90",
@@ -143,7 +185,10 @@
    "source": "ats",
    "dateApplied": "2026-11-06",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "b33e7d4f",
@@ -152,7 +197,10 @@
    "source": "ats",
    "dateApplied": "2026-11-08",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "01164c0d",
@@ -161,7 +209,10 @@
    "source": "ats",
    "dateApplied": "2026-11-09",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "a9f0ae35",
@@ -170,16 +221,22 @@
    "source": "ats",
    "dateApplied": "2026-11-09",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "bbc34317",
+   "id": "6cea6292",
    "company": "Tata Consultancy Services",
    "role": "Unknown role",
    "source": "linkedin",
    "dateApplied": "2026-11-09",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "039b3175",
@@ -188,7 +245,10 @@
    "source": "ats",
    "dateApplied": "2026-11-09",
    "stage": "rejected",
-   "stageDate": "2026-11-19"
+   "stageDate": "2026-11-19",
+   "outcome": "rejected",
+   "notes": "",
+   "locked": true
   },
   {
    "id": "e745cfab",
@@ -197,7 +257,10 @@
    "source": "linkedin",
    "dateApplied": "2026-11-11",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "f299585a",
@@ -206,7 +269,10 @@
    "source": "ats",
    "dateApplied": "2026-11-16",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "4a0b3f95",
@@ -215,7 +281,10 @@
    "source": "ats",
    "dateApplied": "2026-11-21",
    "stage": "screen",
-   "stageDate": "2026-11-21"
+   "stageDate": "2026-11-21",
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "f4fa456d",
@@ -224,7 +293,10 @@
    "source": "ats",
    "dateApplied": "2026-11-21",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "b979e873",
@@ -233,7 +305,10 @@
    "source": "ats",
    "dateApplied": "2026-11-30",
    "stage": "rejected",
-   "stageDate": "2026-11-30"
+   "stageDate": "2026-11-30",
+   "outcome": "rejected",
+   "notes": "",
+   "locked": true
   },
   {
    "id": "317074db",
@@ -242,7 +317,10 @@
    "source": "ats",
    "dateApplied": "2026-12-01",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "770a56da",
@@ -251,16 +329,22 @@
    "source": "ats",
    "dateApplied": "2026-12-03",
    "stage": "rejected",
-   "stageDate": "2026-12-03"
+   "stageDate": "2026-12-03",
+   "outcome": "rejected",
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "5b58d5ca",
+   "id": "78e6b081",
    "company": "Nychhc",
    "role": "Unknown role",
    "source": "ats",
    "dateApplied": "2026-12-04",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "82d00274",
@@ -269,7 +353,10 @@
    "source": "ats",
    "dateApplied": "2026-12-04",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "0564ca9b",
@@ -278,7 +365,10 @@
    "source": "ats",
    "dateApplied": "2026-12-04",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "d47efa08",
@@ -287,7 +377,10 @@
    "source": "ats",
    "dateApplied": "2026-12-05",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "21b5657a",
@@ -296,7 +389,10 @@
    "source": "ats",
    "dateApplied": "2026-12-05",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "8b948bba",
@@ -305,7 +401,10 @@
    "source": "ats",
    "dateApplied": "2026-12-06",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "67e86fbf",
@@ -314,7 +413,10 @@
    "source": "ats",
    "dateApplied": "2026-12-06",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "d626144d",
@@ -323,7 +425,10 @@
    "source": "ats",
    "dateApplied": "2026-12-06",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "5f68f531",
@@ -332,7 +437,10 @@
    "source": "ats",
    "dateApplied": "2026-12-06",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "4530aab0",
@@ -341,16 +449,22 @@
    "source": "ats",
    "dateApplied": "2026-12-07",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "010b2d9f",
+   "id": "c499596b",
    "company": "Lyra Tech Group",
    "role": "Unknown role",
    "source": "ats",
    "dateApplied": "2026-12-07",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "aa0aa269",
@@ -359,16 +473,22 @@
    "source": "ats",
    "dateApplied": "2026-12-07",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
-   "id": "9dd49ce8",
+   "id": "39132912",
    "company": "OSI Engineering",
    "role": "Unknown role",
    "source": "linkedin",
    "dateApplied": "2026-12-08",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "d0210f13",
@@ -377,7 +497,10 @@
    "source": "ats",
    "dateApplied": "2026-12-08",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "09060e46",
@@ -386,7 +509,10 @@
    "source": "ats",
    "dateApplied": "2026-12-08",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "1412be31",
@@ -395,7 +521,10 @@
    "source": "ats",
    "dateApplied": "2026-12-08",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "7e64c17e",
@@ -404,7 +533,10 @@
    "source": "ats",
    "dateApplied": "2026-12-08",
    "stage": "applied",
-   "stageDate": null
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
   },
   {
    "id": "d6cb7b41",
@@ -508,9 +640,9 @@
    "role": "Sr. Specialist - IT Vendor Management",
    "source": "ats",
    "dateApplied": "2026-10-13",
-   "stage": "round1",
+   "stage": "round2",
    "stageDate": null,
-   "outcome": null,
+   "outcome": "rejected",
    "notes": "",
    "locked": true
   },
@@ -784,9 +916,9 @@
    "role": "Procurement Systems Manager",
    "source": "linkedin",
    "dateApplied": "2026-09-30",
-   "stage": "screen",
+   "stage": "round2",
    "stageDate": "2026-10-19",
-   "outcome": null,
+   "outcome": "ghosted",
    "notes": "",
    "locked": true
   },
@@ -904,9 +1036,9 @@
    "role": "Global Program Manager - Contingent Workforce Program & Governance",
    "source": "linkedin",
    "dateApplied": "2026-09-24",
-   "stage": "round2",
+   "stage": "round3",
    "stageDate": "2026-10-23",
-   "outcome": null,
+   "outcome": "ghosted",
    "notes": "",
    "locked": true
   },
@@ -1554,7 +1686,7 @@
    "dateApplied": "2026-08-25",
    "stage": "round1",
    "stageDate": "2026-09-10",
-   "outcome": null,
+   "outcome": "ghosted",
    "notes": "",
    "locked": true
   },
@@ -1735,6 +1867,54 @@
    "stage": "applied",
    "stageDate": null,
    "outcome": null,
+   "notes": "",
+   "locked": true
+  },
+  {
+   "id": "a298796e",
+   "company": "Zooks (consultant)",
+   "role": "Beeline VMS Functional lead",
+   "source": "recruiter",
+   "dateApplied": "2026-07-09",
+   "stage": "offer",
+   "stageDate": "2026-11-02",
+   "outcome": null,
+   "notes": "",
+   "locked": true
+  },
+  {
+   "id": "679ea3ad",
+   "company": "Otsuka",
+   "role": "HRIS Analyst",
+   "source": "recruiter",
+   "dateApplied": "2026-12-04",
+   "stage": "round1",
+   "stageDate": "2026-12-11",
+   "outcome": null,
+   "notes": "",
+   "locked": true
+  },
+  {
+   "id": "087073ba",
+   "company": "Clarnet",
+   "role": "Service Delivery Manager",
+   "source": "recruiter",
+   "dateApplied": "2026-11-28",
+   "stage": "screen",
+   "stageDate": "2026-12-07",
+   "outcome": null,
+   "notes": "",
+   "locked": true
+  },
+  {
+   "id": "c502e52e",
+   "company": "NextSource",
+   "role": "MSP Program Manager",
+   "source": "networking",
+   "dateApplied": "2026-09-11",
+   "stage": "round2",
+   "stageDate": "2026-09-28",
+   "outcome": "rejected",
    "notes": "",
    "locked": true
   }
