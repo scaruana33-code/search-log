@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-09T22:32:32.950388+00:00",
+ "updated": "2026-12-10T05:31:15.151530+00:00",
  "items": [
+  {
+   "id": "acd5c053",
+   "company": "Paycomonline",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-09",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "6e0d5fec",
+   "company": "Cognizant  Group",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-10",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "7dc86933",
+   "company": "RSM",
+   "role": "applying to RSM!",
+   "source": "ats",
+   "dateApplied": "2026-12-10",
+   "stage": "applied",
+   "stageDate": null
+  },
   {
    "id": "33ccee99",
    "company": "Moody's  Attraction",
@@ -338,13 +365,13 @@
    "locked": true
   },
   {
-   "id": "131c5f3c",
+   "id": "4b568c03",
    "company": "Lyra Technology Group",
    "role": "MSP Project Lead",
-   "source": "12/4/2026",
-   "dateApplied": "2026-12-09",
-   "stage": "applied",
-   "stageDate": null,
+   "source": "ats",
+   "dateApplied": "2026-12-07",
+   "stage": "round1",
+   "stageDate": "2026-12-07",
    "outcome": null,
    "notes": "",
    "locked": true
@@ -1850,23 +1877,23 @@
    "locked": true
   },
   {
-   "id": "679ea3ad",
+   "id": "f99b2576",
    "company": "Otsuka",
    "role": "HRIS Analyst",
    "source": "recruiter",
-   "dateApplied": "2026-12-04",
+   "dateApplied": "2026-12-07",
    "stage": "round1",
-   "stageDate": "2026-12-11",
+   "stageDate": "2026-12-07",
    "outcome": null,
    "notes": "",
    "locked": true
   },
   {
-   "id": "087073ba",
+   "id": "dc730a4f",
    "company": "Clarnet",
    "role": "Service Delivery Manager",
    "source": "recruiter",
-   "dateApplied": "2026-11-28",
+   "dateApplied": "2026-12-07",
    "stage": "round1",
    "stageDate": "2026-12-07",
    "outcome": null,
