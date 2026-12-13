@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-12T23:31:25.802715+00:00",
+ "updated": "2026-12-13T12:25:12.661057+00:00",
  "items": [
-  {
-   "id": "acd5c053",
-   "company": "Paycomonline",
-   "role": "Unknown role",
-   "source": "ats",
-   "dateApplied": "2026-12-09",
-   "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "6e0d5fec",
-   "company": "Cognizant  Group",
-   "role": "Unknown role",
-   "source": "ats",
-   "dateApplied": "2026-12-10",
-   "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "7dc86933",
-   "company": "RSM",
-   "role": "applying to RSM!",
-   "source": "ats",
-   "dateApplied": "2026-12-10",
-   "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "6ab674b3",
-   "company": "Kelly",
-   "role": "Unknown role",
-   "source": "linkedin",
-   "dateApplied": "2026-12-10",
-   "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "49eeb0b2",
-   "company": "Jobgether",
-   "role": "Unknown role",
-   "source": "linkedin",
-   "dateApplied": "2026-12-10",
-   "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "422f65fa",
-   "company": "SPS North America",
-   "role": "applying to SPS North America",
-   "source": "ats",
-   "dateApplied": "2026-12-10",
-   "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "acfbe014",
-   "company": "Jobgether",
-   "role": "Your Job Application: MSP & Contingent Workforce Professionals",
-   "source": "ats",
-   "dateApplied": "2026-12-10",
-   "stage": "applied",
-   "stageDate": null
-  },
-  {
-   "id": "ecb4899d",
-   "company": "Claranet_HRIS_Default",
-   "role": "Service Delivery Manager",
-   "source": "ats",
-   "dateApplied": "2026-12-10",
-   "stage": "applied",
-   "stageDate": null
-  },
   {
    "id": "92ea9f4b",
    "company": "MSP",
@@ -1972,6 +1900,42 @@
    "stage": "round2",
    "stageDate": "2026-09-28",
    "outcome": "rejected",
+   "notes": "",
+   "locked": true
+  },
+  {
+   "id": "c8d138e8",
+   "company": "Paycomonline",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-09",
+   "stage": "applied",
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
+  },
+  {
+   "id": "9c702586",
+   "company": "Cognizant  Group",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-10",
+   "stage": "applied",
+   "stageDate": null,
+   "outcome": null,
+   "notes": "",
+   "locked": true
+  },
+  {
+   "id": "7dc86933",
+   "company": "RSM",
+   "role": "applying to RSM!",
+   "source": "ats",
+   "dateApplied": "2026-12-10",
+   "stage": "applied",
+   "stageDate": null,
+   "outcome": null,
    "notes": "",
    "locked": true
   }
