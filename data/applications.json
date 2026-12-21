@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:00:46.004934+00:00",
+ "updated": "2026-12-21T07:46:06.494277+00:00",
  "items": [
   {
    "id": "92ea9f4b",
@@ -18,6 +18,105 @@
    "dateApplied": "2026-12-12",
    "stage": "rejected",
    "stageDate": "2026-12-12"
+  },
+  {
+   "id": "78f8bc34",
+   "company": "Rivian Automotive",
+   "role": "Applying",
+   "source": "ats",
+   "dateApplied": "2026-12-14",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "1b7eaadc",
+   "company": "MTA Headquarters",
+   "role": "Senior Manager Workforce Forecasting & Planning",
+   "source": "ats",
+   "dateApplied": "2026-12-16",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "9a48d51c",
+   "company": "Stripe",
+   "role": "your application to Stripe",
+   "source": "ats",
+   "dateApplied": "2026-12-17",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "5feacfcb",
+   "company": "Rivian",
+   "role": "your application to Rivian, Stephen",
+   "source": "ats",
+   "dateApplied": "2026-12-17",
+   "stage": "rejected",
+   "stageDate": "2026-12-17"
+  },
+  {
+   "id": "c0b9277f",
+   "company": "Pacific Life",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-18",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "19f93f2d",
+   "company": "Netflix",
+   "role": "Technical Program Manager",
+   "source": "ats",
+   "dateApplied": "2026-12-19",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "886f0512",
+   "company": "Netflix",
+   "role": "Program Manager, Operations",
+   "source": "ats",
+   "dateApplied": "2026-12-19",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "243a8cdd",
+   "company": "Hewlett Packard Enterprise",
+   "role": "your online submission",
+   "source": "ats",
+   "dateApplied": "2026-12-19",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "c6260dfa",
+   "company": "Zoom Communications",
+   "role": "your application to Zoom Communications",
+   "source": "ats",
+   "dateApplied": "2026-12-20",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "0675efce",
+   "company": "Qvest US",
+   "role": "your application to Qvest US",
+   "source": "ats",
+   "dateApplied": "2026-12-20",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "f3240ce7",
+   "company": "Tiffany",
+   "role": "Manager, HRIS and Administration",
+   "source": "ats",
+   "dateApplied": "2026-12-20",
+   "stage": "applied",
+   "stageDate": null
   },
   {
    "id": "33ccee99",
