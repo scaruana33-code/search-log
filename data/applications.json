@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:23:05.554100+00:00",
+ "updated": "2026-12-22T09:06:27.622420+00:00",
  "items": [
   {
    "id": "63c5306d",
@@ -9,6 +9,15 @@
    "dateApplied": "2026-12-21",
    "stage": "rejected",
    "stageDate": "2026-12-21"
+  },
+  {
+   "id": "4853bbcb",
+   "company": "Gr8People",
+   "role": "thank you!",
+   "source": "ats",
+   "dateApplied": "2026-12-22",
+   "stage": "applied",
+   "stageDate": null
   },
   {
    "id": "33ccee99",
