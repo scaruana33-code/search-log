@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:06:27.622420+00:00",
+ "updated": "2026-12-25T22:50:01.824292+00:00",
  "items": [
   {
    "id": "63c5306d",
@@ -16,6 +16,78 @@
    "role": "thank you!",
    "source": "ats",
    "dateApplied": "2026-12-22",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "0f48d661",
+   "company": "CLEAR",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-22",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "ba846715",
+   "company": "Tom Palmer",
+   "role": "Service Delivery Manager",
+   "source": "ats",
+   "dateApplied": "2026-12-23",
+   "stage": "rejected",
+   "stageDate": "2026-12-23"
+  },
+  {
+   "id": "ebf0ca24",
+   "company": "Claranet_HRIS_Default",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-23",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "9e0726cf",
+   "company": "Cardless - Bilt Card",
+   "role": "Unknown role",
+   "source": "ats",
+   "dateApplied": "2026-12-24",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "7f6f399a",
+   "company": "Meta",
+   "role": "applying to Meta",
+   "source": "ats",
+   "dateApplied": "2026-12-24",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "3c14ec2c",
+   "company": "Bancofcal",
+   "role": "Thank you for applying",
+   "source": "ats",
+   "dateApplied": "2026-12-24",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "b3eb25e3",
+   "company": "nextSource  Community",
+   "role": "Strategic Sourcing Generalist",
+   "source": "ats",
+   "dateApplied": "2026-12-25",
+   "stage": "applied",
+   "stageDate": null
+  },
+  {
+   "id": "d14c79bf",
+   "company": "Walmart",
+   "role": "Applying!",
+   "source": "ats",
+   "dateApplied": "2026-12-25",
    "stage": "applied",
    "stageDate": null
   },
